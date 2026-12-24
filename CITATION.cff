@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Pour citer ce logiciel, utiliser la référence de la version employée."
+type: software
+title: "Lithi-Links — Modélisation et analyse spatiale des raccords, remontages et rapprochements archéologiques"
+version: "0.1.0.9010"
+authors:
+  - family-names: "Vaissié"
+    given-names: "Erwan"
+    orcid: "https://orcid.org/0000-0002-7676-9807"
+license: "GPL-3.0-only"
+abstract: "Lithi-Links est un logiciel de recherche en R avec une interface Shiny locale. Il compare huit représentations spatiales des relations entre pièces archéologiques, mesure la dispersion, les orientations et les relations avec la pente, et calcule les taux de participation dans un inventaire complet. Il produit des couches pour QGIS, des tableaux et des rapports. Cette bêta inclut les données synthétiques des Fragments de Narsil et les scripts de contrôle. Les tests externes sont prévus début 2027."
+keywords:
+  - archaeology
+  - lithic refitting
+  - spatial analysis
+  - taphonomy
+  - R
+  - Shiny
+  - QGIS
+repository-code: "https://github.com/erwanvaissie/Lithi-Links"
