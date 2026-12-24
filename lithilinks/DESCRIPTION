@@ -1,0 +1,21 @@
+Package: lithilinks
+Type: Package
+Title: Spatial Models and Descriptive Analysis of Lithic Refitting Relations
+Version: 0.1.0.9010
+Authors@R: person(given = "Erwan", family = "Vaissié",
+    email = "erwan.vaissie@paleotime.fr", role = c("aut", "cre"),
+    comment = c(ORCID = "0000-0002-7676-9807"))
+Author: Erwan Vaissié [aut, cre] (ORCID: <https://orcid.org/0000-0002-7676-9807>)
+Maintainer: Erwan Vaissié <erwan.vaissie@paleotime.fr>
+Description: Builds alternative spatial representations of documented lithic
+    refitting and conjoining relations. Exports model-specific spatial layers
+    and QGIS styles, calculates descriptive geometric and graph measures,
+    and generates a self-contained HTML session report. Includes synthetic
+    examples and explicit handling of missing coordinates. Beta release for external evaluation.
+License: GPL-3
+Encoding: UTF-8
+Imports: sf, DBI, RSQLite, readxl, stats, utils, graphics, grDevices
+Suggests: geometry, terra
+NeedsCompilation: no
+URL: https://github.com/erwanvaissie/Lithi-Links
+BugReports: https://github.com/erwanvaissie/Lithi-Links/issues
