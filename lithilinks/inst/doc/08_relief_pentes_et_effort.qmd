@@ -1,0 +1,68 @@
+---
+title: "Relief, dispersion XYZ et effort de recherche"
+lang: fr
+format:
+  html:
+    toc: true
+    embed-resources: true
+    css: edition.css
+  pdf:
+    toc: true
+    pdf-engine: lualatex
+    include-in-header: entete_pdf.tex
+---
+
+## Activer le module
+
+Bêta 0.1.0.9007. Depuis le projet décompressé, exécuter `source("INSTALLER_ATELIER.R")` dans une session R neuve. Pour le contrôle ciblé, exécuter `source("tests/TESTER_RELIEF.R")`. Pour l’analyse des Fragments de Narsil, exécuter `source("exemples_R/NARSIL_RELIEF.R")`. Les fichiers de pente et d’effort de cet exemple sont entièrement fictifs.
+
+Dans Shiny, ouvrir **Calcul → Options facultatives**. Cocher **Comparer les liaisons à une pente** pour afficher les références, ou **Documenter l’effort de recherche** pour renseigner la campagne. Choisir la colonne portant la clé de l’unité (par exemple UPS), puis une seule source de pente. Le calcul des angles fonctionne avec la case de géométrie 3D décochée. Les données existantes s’utilisent sans ajout de colonnes obligatoires. Les autres paramètres d’analyse (modèles, variables complémentaires, regroupements) gardent leur fonctionnement habituel.
+
+Depuis R, ajouter par exemple `relief=list(geometrie=FALSE, unite="UPS", pentes="exemples/relief/pentes.csv")` à l’appel de `lithi_links()`. Utiliser `relief=list()` pour la géométrie seule. Le dialogue de `lithi_links_interactif()` propose ces options à la fin de la configuration.
+
+## Définir les pentes et l’effort
+
+| Entrée R | Convention |
+|---|---|
+| `pentes` | Table R, CSV UTF-8 ou première feuille XLSX. Une ligne par clé `unite`, champs `inclinaison_deg` et `azimut_descente_deg`. L’inclinaison est comprise entre 0 et moins de 90°, l’azimut est horaire depuis le nord du repère (0 inclus, 360 exclu). Un plan horizontal a un azimut indéterminé. La clé * s’applique aux unités sans ligne spécifique. Pour plusieurs sites ou secteurs partageant des noms d’UPS, préparer une clé composite identique dans les deux tables. |
+| Ancrage et provenance | Facultatifs : `X`, `Y` en unités du SCR, `Z_m` en mètres dans le même référentiel vertical que les pièces, et `source`. Une référence sans altitude suffit aux angles. La comparaison altimétrique requiert un ancrage XYZ. Sans ancrage horizontal, le symbole est placé au centre XY des pièces localisées de l’unité quand il peut être déterminé. |
+| `secteurs` | Couche de polygones de pente dans le SCR de la session, avec les mêmes champs que la table. Fournir un chemin vers un GPKG à une couche, ou `list(fichier=..., couche=...)`. Les recouvrements ambigus et points hors couverture ont un statut explicite. |
+| `surfaces` | Une surface altimétrique monobande en mètres par unité, par exemple `list("UPS 1"="surface.tif")`. En R plusieurs unités sont possibles ; Shiny propose un raster par session. Privilégier des rasters nord en haut à cellules métriques connues. Le gradient est mesuré par différences centrées sur les quatre cellules voisines, avec la résolution et l’unité du SCR. Le Z de référence est celui de la cellule échantillonnée. NoData ou bord insuffisant donnent un statut. Conserver la résolution, la méthode d’interpolation, la surface stratigraphique représentée et la source avec le relevé original. |
+| `transects` | Couche de LINESTRING, éventuellement coudés, dans le SCR du relevé. Un identifiant texte unique `id_profil` est recommandé. Sommet initial = origine de l’abscisse curviligne. |
+| `effort` | Une ligne par campagne ou collection, avec `perimetre`. Champs facultatifs : `jours` ou `jours_min` / `jours_max`, `participants`, `jours_personnes`, `pieces_examinees`, `investissement` (faible / important), `competence` (faible / élevée). Vide = inconnu. Les quatre combinaisons qualitatives restent lisibles. R accepte une table multicampagne, Shiny une saisie pour la session. Le périmètre peut dépasser les pièces liées ; les tableaux filtrés rappellent l’effort déclaré pour la campagne entière. |
+
+## Géométrie des lots
+
+La géométrie est calculée une fois sur les pièces réelles de chaque lot, indépendamment des hypothèses H. Chaque pièce localisée a le même poids. Les centroïdes synthétiques sont exclus. Les axes principaux résultent de la covariance XYZ centrée, en mètres, diviseur n. Les demi-axes sont les écarts-types de population, sans standardisation. Le rang détermine le rendu : point sans dispersion, axe, ellipse ou ellipsoïde filaire à un écart-type. Un ellipsoïde de dispersion peut dépasser l’enveloppe convexe. Sa surface ne correspond pas à un niveau de confiance fixé.
+
+**Volume.** Toutes les pièces doivent posséder XYZ et au moins quatre positions distinctes doivent être non coplanaires à la tolérance de calcul. Le volume est exprimé en m³, la surface externe en m². L’exclusion du volume est consignée, même lorsqu’un axe ou une ellipse est calculable avec les positions connues. Le seuil numérique de rang est le maximum de `tolerance_m` (défaut 1e-7 m) et de 1e-8 fois le premier écart-type. La précision archéologique du relevé peut justifier une tolérance supérieure.
+
+**Plan.** Les deux premiers axes définissent le plan ; le troisième donne la normale. Le pendage vaut 0° pour un plan horizontal. `epaisseur_rms_m` mesure la dispersion perpendiculaire au plan. `planarite` vaut (λ2−λ3)/λ1, λ étant les variances ordonnées. Un faible indice peut correspondre à un axe dominant ou à un nuage peu différencié. `variation_max_retrait_deg` est le plus grand écart angulaire des normales après retrait successif d’une pièce ; valeur manquante si l’un des ajustements est indéterminé. Un effectif faible, un nuage quasi linéaire ou isotrope et une forte instabilité appellent une lecture prudente. Sur un plan presque horizontal, l’azimut est sensible à de très petites erreurs même quand le pendage est stable.
+
+## Lire les résultats dans analyse/relief
+
+| Fichier | Unité de lecture |
+|---|---|
+| formes_lots.csv | Une ligne par lot. Effectifs, rang, rayons, exclusions, volume, surface, plan et stabilité. |
+| segments_pentes.csv | Deux lignes par segment, aux extrémités. `ecart_axe_descente_deg` est axial (0 à 90°). `angle_segment_plan_deg` est l’angle aigu entre la droite XYZ et le plan de référence. `projection_aval_orientee` est le cosinus horizontal signé uniquement pour une liaison orientée (+1 vers l’aval). `ecart_vertical_m` est Z du nœud moins Z de référence. Examiner statut, unité et sous-type avant tout regroupement. |
+| axes_pentes.csv | Une ligne par lot, H, axe, unité et statut de référence. Les angles disponibles aux extrémités pour une même unité sont moyennés. Deux fragments d’un raccord H1 complet donnent deux demi-segments et un axe géométrique. Une unité distincte conserve sa propre comparaison. |
+| bilan_pentes_lots.csv | Effectifs disponibles et moyennes des écarts angulaires par lot, modèle, type, sous-type et unité. Chaque axe binaire H1 compte une fois dans son groupe. |
+| axes_orientation.csv, classes_axes.csv, rose_axes_H*.svg | Un axe physique par lot et représentation après ce dédoublonnage H1. Les classes et les roses donnent les effectifs par modèle, toutes unités confondues. Un axe est compté une fois ; le secteur opposé répète graphiquement son effectif. Les roses historiques du dossier orientations gardent leur convention par segment. |
+| plans_pentes.csv | Une comparaison du plan de lot avec la référence rencontrée à chaque pièce XYZ, distance verticale si possible. Les répétitions documentent la variation spatiale de la référence et partagent le même ajustement du lot. |
+| coupes.csv, coupe_*.svg | Abscisse en mètres, limites basse et haute par lot et par tronçon de transect. Les profils SVG indiquent les lots ; les axes d’affichage peuvent être exagérés verticalement. |
+| references_generales.csv, pentes_apparentes.csv, pente_*.svg | Références générales, pente apparente signée (positive si le profil monte) et décorations orientées nord du repère en haut. Une décoration utilisée sur une carte tournée doit être réorientée. |
+| effort_recherche.csv, parametres_relief.csv | Effort déclaré et paramètres du module. Les comparaisons entre sites doivent tenir compte du périmètre, du matériel examiné et du protocole de recherche. |
+
+Les deux nœuds d’un segment suffisent pour comparer sa direction en plan. Une verticale, un segment nul ou une pente horizontale n’ont pas tous un azimut utilisable. H5 conserve sa géométrie XY. Une liaison inter-UPS reçoit la comparaison propre à chaque extrémité. Un centre mélangeant plusieurs unités est signalé indéterminé pour une référence spécifique. La projection signée des liens techniques décrit l’ordre de la relation dans le repère du terrain. Les ponts, rapprochements, rayons et contacts gardent leurs sous-types.
+
+## Contrôle en plan et en profil QGIS
+
+Ouvrir `analyse/relief/relief.gpkg`. Les couches disponibles dépendent des options et des lots éligibles : `enveloppes_faces` (facettes XYZ), `dispersion_xyz` (axes ou maillages filaires), `symboles_pentes` (flèche de longueur cartographique conventionnelle ; cercle pour pente nulle), `coupes_enveloppes` et, pour les références ancrées, `pentes_en_coupe`. Les lignes de référence représentent le prolongement du plan le long du transect entier. Leur portée archéologique dépend de l’emprise réelle de l’unité.
+
+Pour une coupe, charger aussi les transects utilisés et choisir **la même ligne** dans le profil d’élévation. Activer les couches de coupe, altitude absolue aux sommets et une très petite tolérance positive adaptée au SCR (exemple : 0,001 m). Les lignes basse et haute matérialisent l’intersection réelle sur la longueur du transect ; une tangence ponctuelle est exclue. Les coupes sont recalculées pour chaque nouveau tracé. Le CSV et le SVG permettent de vérifier indépendamment les limites, notamment pour des facettes verticales.
+
+Le témoin `exemples/relief/temoin_coupe.gpkg` est une coupe indépendante de contrôle, en EPSG:9845. Sélectionner le tracé livré dans `temoin_transect.gpkg`, de (1 699 999 ; 4 200 001) à (1 700 007 ; 4 200 001) : entre les abscisses 1 et 6 m, la limite basse reste à 100 m ; la limite haute descend de 105 à 100 m.
+
+## Interpréter une paléosurface
+
+Comparer en priorité le plan d’un lot à une observation de terrain indépendante. La concordance de deux orientations décrit un parallélisme. Évaluer également l’ancrage altimétrique, les écarts au plan, la stabilité par retrait et le contexte stratigraphique. Les zones remaniées de Narsil et les pièces éloignées offrent deux situations synthétiques contrastées pour ce contrôle.

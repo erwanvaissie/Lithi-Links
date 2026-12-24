@@ -1,0 +1,13 @@
+id_piece,X,Y,Z,type_liaison,id_liaison,ordre_liaison,UPS,Ensemble taphonomique,Longueur_max_cm,Classe
+I01,1700000,4200000,100,remontage,rem1,1,UPS 1,Ens. A,2,moyen
+I02,1700001,4200001,100,remontage,rem1,2,UPS 2,Ens. A,1.5,petit
+I03,1700002,4200001,100,raccord,rac1,1a,UPS 1,Ens. A,3,grand
+I04,,,,raccord,rac1,1b,UPS 2,Ens. B,,
+I05,,,,,,,UPS 1,Ens. A,3,grand
+I06,,,,,,,UPS 1,Ens. A,1,petit
+I07,,,,,,,UPS 2,Ens. A,2,moyen
+I08,,,,,,,UPS 2,Ens. A,1.9,petit
+I09,,,,,,,UPS 2,Ens. B,4,grand
+I10,,,,,,,UPS 2,Ens. B,0.8,petit
+I11,,,,,,,,Ens. B,1.2,petit
+I12,,,,,,,UPS 2,Ens. B,,

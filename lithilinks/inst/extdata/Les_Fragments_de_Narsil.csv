@@ -1,0 +1,183 @@
+id_piece,X,Y,Z,type_liaison,id_liaison,ordre_liaison,reference_h4,nature_piece,Zone,UPS,Ensemble taphonomique,Type de fouille,Matière première,Catégorie technologique
+NAR-001,1700001.125,4199999.7,100.991,remontage,N1-REM01,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-002,1700000.805,4199999.48,100.979,remontage,N1-REM01,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-003,1700000.825,4199999.545,101.029,remontage,N1-REM01,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-004,1700001.026,4199999.712,101.003,remontage,N1-REM01,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-005,1700000.769,4199999.435,101.017,remontage,N1-REM01,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-006,1700000.985,4199999.519,101.035,remontage,N1-REM01,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-007,1700001.005,4199999.593,100.966,remontage,N1-REM01,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-008,1700000.703,4199999.437,100.99,remontage,N1-REM01,8,1,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Nucléus
+NAR-009,1700001.344,4200000.62,100.977,remontage,N1-REM02,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-010,1700001.088,4200000.77,100.976,remontage,N1-REM02,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-011,1700000.869,4200000.7,101.022,remontage,N1-REM02,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-012,1700001.603,4200000.571,100.973,remontage,N1-REM02,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-013,1700001.133,4200000.731,101.003,remontage,N1-REM02,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-014,1700001.092,4200000.642,100.992,remontage,N1-REM02,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-015,1700000.935,4200000.667,100.992,remontage,N1-REM02,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-016,1699999.365,4200001.34,100.969,remontage,N1-REM03,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-017,1699998.998,4200001.16,101.007,remontage,N1-REM03,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-018,1699999.275,4200001.145,100.981,remontage,N1-REM03,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-019,1699999.686,4200001.355,100.985,remontage,N1-REM03,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-020,1699999.073,4200001.117,100.978,remontage,N1-REM03,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-021,1699999.152,4200001.116,100.968,remontage,N1-REM03,5,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-022,1699999.159,4200001.157,100.981,remontage,N1-REM03,6,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-023,1699998.947,4200001.113,100.97,remontage,N1-REM03,7,1,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Nucléus
+NAR-024,1700000.242,4200000.282,100.968,remontage,N1-REM04,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-025,1699999.853,4200000.229,101.002,remontage,N1-REM04,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-026,1700000.01,4200000.412,101.028,remontage,N1-REM04,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-027,1700000.322,4200000.696,101.018,remontage,N1-REM04,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-028,1699999.783,4200000.28,101.007,remontage,N1-REM04,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-029,1699999.89,4200000.223,100.992,remontage,N1-REM04,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-030,1699999.911,4200000.403,101.013,remontage,N1-REM04,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-031,1700000.007,4200000.426,100.971,remontage,N1-REM04,8,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-032,1700001.521,4200000.243,100.996,remontage,N1-REM05,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-033,1700001.146,4200000.526,101.009,remontage,N1-REM05,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-034,1700001.015,4200000.401,100.973,remontage,N1-REM05,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-035,1700001.281,4200000.677,101.001,remontage,N1-REM05,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-036,1700001.16,4200000.339,100.989,remontage,N1-REM05,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-037,1700001.181,4200000.442,101.025,remontage,N1-REM05,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-038,1700001.104,4200000.476,100.965,remontage,N1-REM05,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-039,1700000.93,4200000.42,101.018,remontage,N1-REM05,8,1,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Nucléus
+NAR-040,1700000.413,4200000.604,100.994,remontage,N1-REM06,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-041,1699999.878,4200000.755,101.028,remontage,N1-REM06,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-042,1699999.748,4200000.621,101.008,remontage,N1-REM06,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-043,1700000.217,4200000.715,100.967,remontage,N1-REM06,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-044,1699999.88,4200000.701,101.025,remontage,N1-REM06,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-045,1699999.786,4200000.644,100.975,remontage,N1-REM06,5,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-046,1699999.891,4200000.508,101.02,remontage,N1-REM06,6,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-047,1699999.787,4200000.614,101.018,remontage,N1-REM06,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-048,1700001.394,4199999.437,100.97,remontage,N1-REM07,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-049,1700000.95,4199999.581,101.007,remontage,N1-REM07,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-050,1700000.789,4199999.636,101.023,remontage,N1-REM07,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-051,1700001.188,4199999.631,100.978,remontage,N1-REM07,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-052,1700000.844,4199999.641,100.992,remontage,N1-REM07,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-053,1700000.869,4199999.633,100.985,remontage,N1-REM07,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-054,1700000.979,4199999.564,101.02,remontage,N1-REM07,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-055,1700000.655,4199999.544,101.035,remontage,N1-REM07,8,1,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Nucléus
+NAR-056,1700000.501,4200001.049,101.023,remontage,N1-REM08,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-057,1700000.321,4200001.229,100.977,remontage,N1-REM08,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-058,1700000.234,4200001.309,101.01,remontage,N1-REM08,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-059,,,,remontage,N1-REM08,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-060,1700000.286,4200001.203,101.018,remontage,N1-REM08,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-061,1700000.173,4200001.188,101.032,remontage,N1-REM08,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-062,1700000.236,4200001.358,101.019,remontage,N1-REM08,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-063,1700000.168,4200001.117,101.011,remontage,N1-REM08,8,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-064,1700000.403,4200001.242,101.021,remontage,N1-REM09,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-065,1700000.032,4200001.252,100.972,remontage,N1-REM09,2,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-066,1700000.009,4200001.271,101.016,remontage,N1-REM09,3,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-067,1700000.323,4200001.225,101.027,remontage,N1-REM09,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-068,1699999.999,4200001.306,100.982,remontage,N1-REM09,5,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-069,1700000.174,4200001.195,100.977,remontage,N1-REM09,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-070,1700000.063,4200001.148,100.983,remontage,N1-REM09,7,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-071,1700000.582,4200000.641,100.968,mixte,N1-MIX10,1,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-072,1700000.027,4200000.709,100.977,mixte,N1-MIX10,2a,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-073,1700000.217,4200000.813,101.004,mixte,N1-MIX10,2b,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-074,1700000.405,4200001.043,100.989,mixte,N1-MIX10,2c,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-075,1700000.293,4200000.67,100.974,mixte,N1-MIX10,2d,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-076,1700000.072,4200000.699,100.965,mixte,N1-MIX10,3,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-077,1700000.049,4200000.684,100.968,mixte,N1-MIX10,4,0,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-078,1700000.099,4200000.663,101.026,mixte,N1-MIX10,5a,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-079,1700000.283,4200000.792,101.03,mixte,N1-MIX10,5b,0,fragment,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-080,1700000.189,4200000.746,101.024,mixte,N1-MIX10,6,0,objet_sub_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-081,1699999.964,4200000.697,100.976,mixte,N1-MIX10,7,1,objet_entier,Zone 1,UPS 1,Ens. A,manuelle,Silex blond,Nucléus
+NAR-082,1700017.037,4200003.073,100.698,remontage,N2-REM01,1,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-083,1700019.29,4200003.969,100.615,remontage,N2-REM01,2,0,objet_sub_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Éclat
+NAR-084,1700018.514,4200005.799,100.416,remontage,N2-REM01,3,0,objet_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Éclat
+NAR-085,1700018.934,4200003.092,100.601,remontage,N2-REM01,4,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-086,1700018.462,4200006.382,100.509,remontage,N2-REM01,5,0,objet_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Éclat
+NAR-087,1700019.47,4200003.72,100.538,remontage,N2-REM01,6,1,objet_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Nucléus
+NAR-088,1700015.491,4200003.488,100.497,remontage,N2-REM02,1,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-089,1700016.188,4200002.043,100.5,remontage,N2-REM02,2,0,objet_sub_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex gris,Éclat
+NAR-090,1700022.943,4200008.76,100.434,remontage,N2-REM02,3,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-091,1700025.063,4200008.308,100.516,remontage,N2-REM02,4,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-092,1700026.391,4200007.269,100.465,remontage,N2-REM02,5,1,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Nucléus
+NAR-093,1700016.501,4200003.961,100.519,remontage,N2-REM03,1,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-094,1700019.644,4200003.267,100.605,remontage,N2-REM03,2,0,objet_sub_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-095,1700018.064,4200003.772,100.509,remontage,N2-REM03,3,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex brun,Éclat
+NAR-096,1700026.448,4200006.792,100.38,remontage,N2-REM03,4,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-097,1700026.179,4200007.606,,remontage,N2-REM03,5,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-098,1700027.695,4200008.246,100.293,remontage,N2-REM03,6,0,objet_sub_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-099,1700020.229,4200006.871,100.555,mixte,N2-MIX04,1,0,objet_entier,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Éclat
+NAR-100,1700019.011,4200004.217,100.461,mixte,N2-MIX04,2a,0,fragment,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-101,1700020.61,4200007.103,100.595,mixte,N2-MIX04,2b,0,fragment,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-102,1700018.681,4200006.377,100.684,mixte,N2-MIX04,2c,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-103,1700018.215,4200005.71,100.601,mixte,N2-MIX04,3,0,objet_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Éclat
+NAR-104,1700018.98,4200003.623,100.37,mixte,N2-MIX04,4,1,objet_entier,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Nucléus
+NAR-105,1700024.96,4200005.976,100.535,mixte,N2-MIX05,1,0,objet_entier,Zone 2,UPS 1,Ens. B,manuelle,Silex gris,Éclat
+NAR-106,1700023.69,4200009.389,100.458,mixte,N2-MIX05,2a,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-107,1700025.282,4200009.554,100.489,mixte,N2-MIX05,2b,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-108,1700027.006,4200006.176,100.591,mixte,N2-MIX05,2c,0,fragment,Zone 2,UPS 1,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-109,1700027.046,4200006.514,100.434,mixte,N2-MIX05,2d,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-110,1700023.823,4200008.198,100.549,mixte,N2-MIX05,3,0,objet_sub_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-111,1700023.146,4200006.471,100.605,mixte,N2-MIX05,4,0,objet_entier,Zone 2,UPS 1,Ens. B,manuelle,Silex gris,Éclat
+NAR-112,1700027.07,4200006.989,100.273,mixte,N2-MIX05,5,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-113,1700026.533,4200008.785,100.278,mixte,N2-MIX06,1,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-114,,,,mixte,N2-MIX06,2a,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-115,1700028.506,4200008.413,100.449,mixte,N2-MIX06,2b,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-116,1700025.463,4200006.683,100.507,mixte,N2-MIX06,3a,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-117,1700027.819,4200010.857,100.457,mixte,N2-MIX06,3b,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-118,1700027.135,4200007.025,100.376,mixte,N2-MIX06,3c,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-119,1700024.384,4200006.868,100.323,mixte,N2-MIX06,4,1,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Nucléus
+NAR-120,1700018.585,4200005.984,100.452,raccord,N2-RAC07,1a,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-121,1700019.822,4200002.232,100.508,raccord,N2-RAC07,1b,0,fragment,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-122,1700018.014,4200004.83,100.477,raccord,N2-RAC07,1c,0,fragment,Zone 2,UPS 2,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-123,1700016.179,4200006.502,100.563,raccord,N2-RAC07,1d,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex blond,Fragment d’éclat
+NAR-124,1700016.762,4200005.25,100.597,raccord,N2-RAC08,1a,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex gris,Fragment d’éclat
+NAR-125,1700019.266,4200002.871,100.675,raccord,N2-RAC08,1b,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex gris,Fragment d’éclat
+NAR-126,1700019.004,4200004.133,100.646,raccord,N2-RAC08,1c,0,fragment,Zone 2,UPS 1,Ens. A,manuelle,Silex gris,Fragment d’éclat
+NAR-127,1700026.176,4200007.852,100.463,raccord,N2-RAC09,1a,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-128,1700026.366,4200008.787,100.342,raccord,N2-RAC09,1b,0,fragment,Zone 2,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-129,1700027.471,4200005.311,100.539,rapprochement,N2-RAP10,,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex blond à cortex crayeux,Éclat
+NAR-130,1700023.345,4200005.409,100.303,rapprochement,N2-RAP10,,0,objet_sub_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex blond à cortex crayeux,Éclat
+NAR-131,1700026.234,4200007.427,100.348,rapprochement,N2-RAP10,,0,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex blond à cortex crayeux,Éclat
+NAR-132,1700025.725,4200008.149,100.412,rapprochement,N2-RAP10,,1,objet_entier,Zone 2,UPS 2,Ens. B,manuelle,Silex blond à cortex crayeux,Nucléus
+NAR-133,1700046.37,4200001.523,99.964,remontage,N3-REM01,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-134,1700046.952,4200001.225,99.997,remontage,N3-REM01,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-135,1700047.456,4200001.719,100.025,remontage,N3-REM01,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-136,1700047.069,4200002.299,100.037,remontage,N3-REM01,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-137,1700046.496,4200002.1,99.999,remontage,N3-REM01,5,1,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Nucléus
+NAR-138,1700046.387,4200001.619,99.99,remontage,N3-REM02,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-139,1700057.443,4200005.612,100.023,remontage,N3-REM02,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,mécanisée,Silex gris,Éclat
+NAR-140,1700047.102,4200002.46,100.011,remontage,N3-REM02,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-141,1700046.47,4200002.439,100.02,remontage,N3-REM02,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-142,1700046.417,4200001.891,100.008,remontage,N3-REM03,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-143,1700046.974,4200001.818,100.005,remontage,N3-REM03,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-144,1700047.444,4200001.998,100.026,remontage,N3-REM03,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-145,1700047.377,4200002.532,99.991,remontage,N3-REM03,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-146,1700046.918,4200002.678,99.982,remontage,N3-REM03,5,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-147,1700046.357,4200002.535,99.967,remontage,N3-REM03,6,1,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Nucléus
+NAR-148,1700046.767,4200003.709,100.028,remontage,N3-REM04,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-149,1700047.214,4200004.026,100.023,remontage,N3-REM04,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-150,1700047.502,4200004.501,99.982,remontage,N3-REM04,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-151,1700047.036,4200004.91,100.037,remontage,N3-REM04,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-152,1700046.507,4200004.678,99.972,remontage,N3-REM04,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-153,1700046.288,4200004.121,100.023,remontage,N3-REM04,5,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-154,1700047.01,4200002.89,99.96,remontage,N3-REM05,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-155,1700057.62,4200006.12,99.955,remontage,N3-REM05,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,mécanisée,Silex gris,Éclat
+NAR-156,1700045.968,4200002.71,100.022,remontage,N3-REM05,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-157,1700057.03,4200005.105,100.03,remontage,N3-REM05,4,0,objet_entier,Zone 3,UPS 2,Ens. B,mécanisée,Silex gris,Éclat
+NAR-158,1700046.992,4200002.271,99.974,remontage,N3-REM05,5,1,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Nucléus
+NAR-159,,,,remontage,N3-REM06,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-160,1700048.673,4200002.505,100.029,remontage,N3-REM06,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-161,1700047.91,4200002.69,100.031,remontage,N3-REM06,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-162,1700047.617,4200001.957,100.01,remontage,N3-REM06,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Éclat
+NAR-163,1700046.636,4200002.857,99.99,remontage,N3-REM07,1,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-164,1700046.574,4200003.388,100.03,remontage,N3-REM07,2,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-165,1700046.235,4200003.705,99.955,remontage,N3-REM07,3,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-166,1700045.827,4200003.489,99.971,remontage,N3-REM07,4,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-167,1700045.617,4200003.002,99.959,remontage,N3-REM07,5,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-168,1700046.087,4200002.657,100.042,remontage,N3-REM07,6,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex blond,Éclat
+NAR-169,1700057.165,4200006.608,99.988,mixte,N3-MIX08,1,0,objet_entier,Zone 3,UPS 2,Ens. B,mécanisée,Silex gris,Éclat
+NAR-170,1700046.303,4200003.981,100.039,mixte,N3-MIX08,2a,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-171,1700046.617,4200003.609,99.971,mixte,N3-MIX08,2b,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-172,1700047.132,4200003.527,99.975,mixte,N3-MIX08,2c,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Fragment d’éclat
+NAR-173,1700056.92,4200007.304,99.998,mixte,N3-MIX08,3,0,objet_entier,Zone 3,UPS 2,Ens. B,mécanisée,Silex gris,Éclat
+NAR-174,1700047.22,4200004.387,99.963,mixte,N3-MIX08,4,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Éclat
+NAR-175,1700046.865,4200004.789,99.988,mixte,N3-MIX08,5,1,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris,Nucléus
+NAR-176,1700047.039,4200002.135,99.995,raccord,N3-RAC09,1a,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-177,1700047.973,4200002.404,99.963,raccord,N3-RAC09,1b,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-178,1700047.178,4200003.174,99.989,raccord,N3-RAC09,1c,0,fragment,Zone 3,UPS 2,Ens. B,manuelle,Silex brun,Fragment d’éclat
+NAR-179,1700046.892,4200001.538,100.026,rapprochement,N3-RAP10,,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris rubané,Éclat
+NAR-180,1700047.648,4200001.92,100.013,rapprochement,N3-RAP10,,0,objet_sub_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris rubané,Éclat
+NAR-181,1700047.489,4200002.742,100.032,rapprochement,N3-RAP10,,0,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris rubané,Éclat
+NAR-182,1700046.638,4200002.421,100.006,rapprochement,N3-RAP10,,1,objet_entier,Zone 3,UPS 2,Ens. B,manuelle,Silex gris rubané,Nucléus

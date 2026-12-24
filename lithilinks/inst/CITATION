@@ -1,0 +1,6 @@
+bibentry("Manual",
+  title = "Lithi-Links — Modélisation et analyse spatiale des raccords, remontages et rapprochements archéologiques",
+  author = person("Erwan", "Vaissié"),
+  note = "Logiciel de recherche, bêta 0.1.0.9010",
+  url = "https://github.com/erwanvaissie/Lithi-Links/releases/tag/v0.1.0.9010"
+)
